@@ -524,7 +524,7 @@ wheels = [
 
 [[package]]
 name = "jumeaux"
-version = "6.1.9"
+version = "7.0.0"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
